@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stop Watch</title>
+    <link rel="stylesheet" href="stopwatch.css">
+</head>
+
+<body>
+    <h1 id="heading">Stop Watch</h1>
+
+    <div class="outer-box">
+        <div class="timer-box">
+            <h2 id="hr">00</h2>
+            <h2>: </h2>
+            <h2 id="min">00</h2>
+            <h2>: </h2>
+            <h2 id="sec">00</h2>
+            <h2>: </h2>
+            <h2 id="milli">00</h2>
+        </div>
+        <div class="btn-box flex">
+            <button class="btns" id="lapBtn">Lap</button>
+            <button class="btns" id="start">Start</button>
+        </div>
+        <div id="lap_box" class="laps">
+            <h2 align="center" id="head3">Laps</h2>
+            <ol id="lapList"></ol>
+        </div>
+    </div>
+    
+    <script src="stopWatch.js"></script>
+</body>
+
+</html>
